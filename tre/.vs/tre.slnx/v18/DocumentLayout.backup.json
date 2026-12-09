@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anth09001\\Documents\\Prog\\repos\\inlamningrandom\\tre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{322236CE-1E8A-4A73-B363-E5D322CA01F9}|tre\\tre.csproj|c:\\users\\anth09001\\documents\\prog\\repos\\inlamningrandom\\tre\\tre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{322236CE-1E8A-4A73-B363-E5D322CA01F9}|tre\\tre.csproj|solutionrelative:tre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anth09001\\Documents\\Prog\\repos\\inlamningrandom\\tre\\tre\\Program.cs",
+              "RelativeDocumentMoniker": "tre\\Program.cs",
+              "ToolTip": "C:\\Users\\anth09001\\Documents\\Prog\\repos\\inlamningrandom\\tre\\tre\\Program.cs*",
+              "RelativeToolTip": "tre\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:02:03.125Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

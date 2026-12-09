@@ -1,0 +1,15 @@
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\bin\Debug\net10.0\tre.exe
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\bin\Debug\net10.0\tre.deps.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\bin\Debug\net10.0\tre.runtimeconfig.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\bin\Debug\net10.0\tre.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\bin\Debug\net10.0\tre.pdb
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.AssemblyInfoInputs.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.AssemblyInfo.cs
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.csproj.CoreCompileInputs.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.sourcelink.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\refint\tre.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.pdb
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\tre.genruntimeconfig.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\tre\tre\obj\Debug\net10.0\ref\tre.dll

@@ -1,0 +1,15 @@
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\bin\Debug\net10.0\fyra.exe
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\bin\Debug\net10.0\fyra.deps.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\bin\Debug\net10.0\fyra.runtimeconfig.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\bin\Debug\net10.0\fyra.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\bin\Debug\net10.0\fyra.pdb
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.AssemblyInfoInputs.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.AssemblyInfo.cs
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.csproj.CoreCompileInputs.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.sourcelink.json
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\refint\fyra.dll
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.pdb
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\fyra.genruntimeconfig.cache
+C:\Users\anth09001\Documents\Prog\repos\inlamningrandom\fyra\fyra\obj\Debug\net10.0\ref\fyra.dll
